@@ -1,4 +1,4 @@
-## Tech Talk 0 Notes
+## Tech Talk 0
 * data structures organize data
   * very algorithmic
   * works w/ algorithms to create programs
