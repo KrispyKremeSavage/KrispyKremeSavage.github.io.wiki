@@ -10,6 +10,7 @@
 
 * arrays and hash maps are common data structures seen in both imperative and object oriented paradigms
   * arrays have a set key called the index, which include values from 0 to n-1 (number of values within array) while you can control the key for hash maps and you can make it a number, string or symbol 
+  * arrays allow for duplicate elements, but hash maps don't allow for duplicate keys (allows for duplicate values)
 
 
 
